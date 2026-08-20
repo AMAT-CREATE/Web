@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Pribadi | Web Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts & Lucide Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="logo">Dev<span>Portfolio</span>.</a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#hero" class="nav-link active">Beranda</a>
+        <a href="#about" class="nav-link">Tentang</a>
+        <a href="#skills" class="nav-link">Keahlian</a>
+        <a href="#projects" class="nav-link">Proyek</a>
+        <a href="#contact" class="nav-link">Kontak</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Ganti Tema">🌙</button>
+        <button id="menu-btn" class="hamburger" aria-label="Buka Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <span class="badge">Tersedia untuk Freelance & Full-time</span>
+        <h1>Halo, Saya <span class="highlight">Budi Santoso</span></h1>
+        <p class="subtitle">Full-Stack Web Developer & UI/UX Enthusiast yang berfokus membangun aplikasi web modern, cepat, dan terukur.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+          <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="hero-avatar">
+        <div class="avatar-card">
+          <div class="avatar-placeholder">👨‍💻</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2>Tentang Saya</h2>
+        <p>Mengenal lebih dekat pengalaman dan ketertarikan saya dalam rekayasa web.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Pengalaman Singkat</h3>
+          <p>Saya memiliki pengalaman dalam membangun antarmuka web yang intuitif serta arsitektur backend yang aman dan efisien. Senang belajar teknologi baru dan memecahkan tantangan teknis.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-box">
+            <h4>3+</h4>
+            <p>Tahun Pengalaman</p>
+          </div>
+          <div class="stat-box">
+            <h4>20+</h4>
+            <p>Proyek Selesai</p>
+          </div>
+          <div class="stat-box">
+            <h4>15+</h4>
+            <p>Klien Puas</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <h2>Keahlian & Teknologi</h2>
+        <p>Tools dan teknologi yang biasa saya gunakan dalam alur kerja harian.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-item">HTML5 / Semantic Web</div>
+        <div class="skill-item">CSS3 / Tailwind / SASS</div>
+        <div class="skill-item">JavaScript (ES6+) / TypeScript</div>
+        <div class="skill-item">React / Next.js / Vue</div>
+        <div class="skill-item">Node.js / Express / Python</div>
+        <div class="skill-item">PostgreSQL / MySQL / MongoDB</div>
+        <div class="skill-item">Git / GitHub / CI-CD</div>
+        <div class="skill-item">RESTful API / Docker</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <h2>Proyek Pilihan</h2>
+        <p>Beberapa aplikasi dan situs web yang telah saya kembangkan baru-baru ini.</p>
+      </div>
+      <div class="project-grid">
+        <!-- Card 1 -->
+        <article class="project-card">
+          <div class="project-img-box">
+            <span class="project-tag">Full-Stack</span>
+          </div>
+          <div class="project-body">
+            <h3>E-Commerce Dashboard</h3>
+            <p>Platform dashboard analitik penjualan terintegrasi dengan laporan real-time dan manajemen inventaris produk.</p>
+            <div class="project-tech">
+              <span>Next.js</span>
+              <span>Tailwind</span>
+              <span>PostgreSQL</span>
+            </div>
+            <a href="#" class="project-link">Lihat Demo &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="project-card">
+          <div class="project-img-box">
+            <span class="project-tag">Frontend App</span>
+          </div>
+          <div class="project-body">
+            <h3>Task Manager & Kanban</h3>
+            <p>Aplikasi manajemen tugas tim dengan fitur drag-and-drop, label prioritas, serta mode kolaborasi instan.</p>
+            <div class="project-tech">
+              <span>React</span>
+              <span>Redux</span>
+              <span>CSS Modules</span>
+            </div>
+            <a href="#" class="project-link">Lihat Demo &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="project-card">
+          <div class="project-img-box">
+            <span class="project-tag">API & Backend</span>
+          </div>
+          <div class="project-body">
+            <h3>Rest API Gateway & Auth</h3>
+            <p>Sistem otentikasi JWT terpusat dengan rate limiting, hashing password aman, dan dokumentasi Swagger lengkap.</p>
+            <div class="project-tech">
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>Redis</span>
+            </div>
+            <a href="#" class="project-link">Lihat Demo &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2>Hubungi Saya</h2>
+        <p>Punya ide proyek atau ingin berdiskusi? Kirimkan pesan di bawah ini.</p>
+      </div>
+      <div class="contact-wrapper">
+        <form class="contact-form" id="contact-form">
+          <div class="input-group">
+            <label for="name">Nama Lengkap</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="input-group">
+            <label for="email">Alamat Email</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="input-group">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="5" placeholder="Ceritakan detail proyek atau pertanyaan Anda..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary submit-btn">Kirim Pesan</button>
+          <div class="form-feedback" id="form-feedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Budi Santoso. Dibuat dengan cinta & kode bersih.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
